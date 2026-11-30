@@ -177,6 +177,8 @@ Want to contribute to this page? Create an issue [here](https://github.com/tbep-
     
     -   2025 provisional water quality report card: [link](https://tbep-tech.github.io/tbep-os-presentations/wq_report_card_2025_updates.html)
 
+    -   2026 provisional water quality report card: [link](https://tbep-tech.github.io/tbep-os-presentations/wq_report_card_2026_updates.html)
+
     -   2022-2024 loading updates: [link](https://tbep-tech.github.io/tbep-os-presentations/nmc_loading_2224.html)
 
     -  Exploring the Assimilative Capacity of Old Tampa Bay (Jan 2026): [link](https://tbep-tech.github.io/explore-ass-cap/explore.html)
