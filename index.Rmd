@@ -227,6 +227,8 @@ Want to contribute to this page? Create an issue [here](https://github.com/tbep-
 
     -   OS updates, Jun 24th, 2026: [link](http://tbep-tech.github.io/tbep-os-presentations/osupdates06242026.html)
 
+    -   OS updates, Dec 9th, 2026: [link](http://tbep-tech.github.io/tbep-os-presentations/osupdates12092026.html)
+
 -   **Open Science Workshop Sep 2019**
 
     -   What is open science: [link](http://tbep-tech.github.io/tbep-os-presentations/what_is_os.html)
